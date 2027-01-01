@@ -1,0 +1,19 @@
+{
+  "name": "node-starter",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@php-wasm/node": "latest",
+    "@php-wasm/universal": "latest",
+    "fs-ext-extra-prebuilt": "file:./fs-ext-stub"
+  },
+  "overrides": {
+    "fs-ext-extra-prebuilt": "$fs-ext-extra-prebuilt"
+  },
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "stackblitz": {
+    "startCommand": "npm run dev"
+  }
+}
